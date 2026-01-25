@@ -9,3 +9,4 @@ def divide(a, b):
     if b == 0:
         return None
     return a/b
+#adding comments for task 3
